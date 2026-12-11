@@ -506,3 +506,250 @@ nav a:hover {
         transform: none;
     }
 }
+
+/* =========================================
+   THE WALK N MORE METHOD
+   ========================================= */
+
+.method-section {
+    padding: 45px 0 65px;
+}
+
+.method-tagline {
+    color: var(--secondary);
+    font-size: clamp(22px, 4vw, 30px);
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+.method-intro {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.method-intro h3 {
+    font-size: 24px;
+}
+
+.method-intro p {
+    font-size: 17px;
+}
+
+/* Walking area illustration */
+
+.method-diagram {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 35px;
+    max-width: 800px;
+    margin: 0 auto 55px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.method-diagram svg {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+    margin: 0 auto 25px;
+}
+
+.method-diagram h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.method-diagram p {
+    margin: 8px 0;
+}
+
+.method-note {
+    font-size: 12px;
+}
+
+/* Benefits */
+
+.method-subheading {
+    margin-top: 40px;
+}
+
+.method-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 50px;
+}
+
+/* Indoor walking guide */
+
+.method-guide {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 26px;
+    padding: 40px;
+    box-shadow: var(--shadow);
+    margin-bottom: 35px;
+}
+
+.method-guide h2 {
+    text-align: center;
+    margin-top: 0;
+    font-size: 30px;
+}
+
+.method-steps {
+    list-style: none;
+    counter-reset: walking-step;
+    padding: 0;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+.method-steps li {
+    position: relative;
+    counter-increment: walking-step;
+    padding: 18px 15px 18px 60px;
+    border-bottom: 1px solid var(--border);
+    color: var(--muted);
+}
+
+.method-steps li:last-child {
+    border-bottom: none;
+}
+
+.method-steps li::before {
+    content: counter(walking-step);
+    position: absolute;
+    left: 5px;
+    top: 16px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        #00BFA5,
+        #008CFF
+    );
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+}
+
+.method-steps strong {
+    display: block;
+    color: var(--text);
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+/* Safety information */
+
+.method-safety {
+    background: var(--background-end);
+    border-left: 4px solid var(--accent);
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin: 30px auto 0;
+    max-width: 850px;
+}
+
+/* Motivational closing section */
+
+.method-cta {
+    background: linear-gradient(
+        135deg,
+        #061A4A,
+        #0B334D
+    );
+    border-radius: 26px;
+    padding: 55px 30px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.method-cta h2 {
+    color: #FFFFFF;
+    font-size: clamp(28px, 5vw, 44px);
+    letter-spacing: -0.8px;
+    margin: 0 0 25px;
+}
+
+.method-cta p {
+    color: #CBD5E1;
+    max-width: 650px;
+    margin: 20px auto;
+    font-size: 16px;
+}
+
+.method-cta h3 {
+    color: #00D5B5;
+    font-size: clamp(16px, 3vw, 24px);
+    letter-spacing: 2px;
+    margin-top: 35px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .method-benefits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .method-section {
+        padding: 25px 0 40px;
+    }
+
+    .method-diagram {
+        padding: 18px;
+    }
+
+    .method-guide {
+        padding: 22px;
+    }
+
+    .method-guide h2 {
+        font-size: 24px;
+    }
+
+    .method-benefits-grid {
+        gap: 12px;
+    }
+
+    .method-steps li {
+        padding-left: 50px;
+        padding-right: 0;
+        font-size: 14px;
+    }
+
+    .method-cta {
+        padding: 40px 20px;
+    }
+
+    .navigation nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .method-benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
